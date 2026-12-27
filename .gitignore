@@ -1,0 +1,42 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# ===== Jupyter =====
+*.ipynb
+
+# ===== Модели и веса =====
+models/
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# ===== Чекпоинты =====
+checkpoint-*/
+**/checkpoint-*/
+
+# ===== Кэш =====
+.cache/
+.huggingface/
+
+# ===== Тяжёлые / исходные данные (не кладём в git) =====
+dataset_blocks.json
+json_raw/
+doc_clean/
+resources/
+
+# ===== Предсказания (большие; метрики — кладём) =====
+results/zero_shot_full_detector.json
+results/zero_shot_full_generator.json
+results/lora_detector_test.json
+results/lora_generator_test.json
+
+# ===== Системное =====
+.DS_Store
+Thumbs.db
+*.crdownload

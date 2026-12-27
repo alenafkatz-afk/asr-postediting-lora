@@ -1,0 +1,171 @@
+{
+  "source": "/content/drive/MyDrive/Проект постобработка интервью/dataset_filtered.json",
+  "ratio": 2.0,
+  "target_total": 4090,
+  "selected_total": 4088,
+  "min_words": 5,
+  "seed": 42,
+  "overlap_lens": [
+    21
+  ],
+  "duplicates": 0,
+  "H_err": {
+    "21": 1379,
+    "24": 40,
+    "26": 17,
+    "23": 137,
+    "22": 425,
+    "27": 7,
+    "69": 1,
+    "25": 21,
+    "29": 3,
+    "30": 5,
+    "43": 1,
+    "31": 2,
+    "33": 1,
+    "34": 1,
+    "42": 1,
+    "35": 1,
+    "28": 1,
+    "41": 1,
+    "150": 1
+  },
+  "H_norm": {
+    "21": 2758,
+    "22": 850,
+    "23": 274,
+    "24": 80,
+    "25": 42,
+    "26": 34,
+    "27": 14,
+    "28": 2,
+    "29": 6,
+    "30": 10,
+    "31": 4,
+    "33": 2,
+    "34": 2,
+    "35": 2,
+    "41": 2,
+    "42": 2,
+    "43": 2,
+    "69": 2
+  },
+  "coverage": {
+    "21": {
+      "target": 2758,
+      "available": 7615,
+      "taken": 2758,
+      "shortage": 0
+    },
+    "22": {
+      "target": 850,
+      "available": 889,
+      "taken": 850,
+      "shortage": 0
+    },
+    "23": {
+      "target": 274,
+      "available": 759,
+      "taken": 274,
+      "shortage": 0
+    },
+    "24": {
+      "target": 80,
+      "available": 658,
+      "taken": 80,
+      "shortage": 0
+    },
+    "25": {
+      "target": 42,
+      "available": 578,
+      "taken": 42,
+      "shortage": 0
+    },
+    "26": {
+      "target": 34,
+      "available": 484,
+      "taken": 34,
+      "shortage": 0
+    },
+    "27": {
+      "target": 14,
+      "available": 424,
+      "taken": 14,
+      "shortage": 0
+    },
+    "28": {
+      "target": 2,
+      "available": 359,
+      "taken": 2,
+      "shortage": 0
+    },
+    "29": {
+      "target": 6,
+      "available": 309,
+      "taken": 6,
+      "shortage": 0
+    },
+    "30": {
+      "target": 10,
+      "available": 272,
+      "taken": 10,
+      "shortage": 0
+    },
+    "31": {
+      "target": 4,
+      "available": 239,
+      "taken": 4,
+      "shortage": 0
+    },
+    "33": {
+      "target": 2,
+      "available": 181,
+      "taken": 2,
+      "shortage": 0
+    },
+    "34": {
+      "target": 2,
+      "available": 160,
+      "taken": 2,
+      "shortage": 0
+    },
+    "35": {
+      "target": 2,
+      "available": 141,
+      "taken": 2,
+      "shortage": 0
+    },
+    "41": {
+      "target": 2,
+      "available": 79,
+      "taken": 2,
+      "shortage": 0
+    },
+    "42": {
+      "target": 2,
+      "available": 68,
+      "taken": 2,
+      "shortage": 0
+    },
+    "43": {
+      "target": 2,
+      "available": 63,
+      "taken": 2,
+      "shortage": 0
+    },
+    "69": {
+      "target": 2,
+      "available": 5,
+      "taken": 2,
+      "shortage": 0
+    },
+    "150": {
+      "target": 2,
+      "available": 0,
+      "taken": 0,
+      "shortage": 2
+    }
+  },
+  "total_shortage": 2,
+  "note": "Точный подбор по длинам. Для L=21 окна перекрываются (шаг 1), для остальных — шаг L. Дефицит зафиксирован."
+}

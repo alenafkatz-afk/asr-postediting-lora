@@ -1,0 +1,9 @@
+transformers>=4.45,<5
+peft
+bitsandbytes
+accelerate
+datasets
+pymorphy3
+pymorphy3-dicts-ru
+python-docx
+requests

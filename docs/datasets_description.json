@@ -1,0 +1,148 @@
+{
+  "corpus": {
+    "pairs": 38,
+    "raw_segments": 48958,
+    "clean_replicas": 17292,
+    "source": "горско-еврейские экспедиции (json_raw + doc_clean)"
+  },
+  "blocks": {
+    "total_replace_blocks": 26545,
+    "window": "10/10 (симметрично)",
+    "note": "скобки и роли вырезаны в parse_clean_docx до нормализации; raw и clean раздельно по индексам"
+  },
+  "filtered": {
+    "total": 2045,
+    "by_type": {
+      "toponym": 831,
+      "term": 674,
+      "name": 305,
+      "ethnonym": 235
+    },
+    "skip": 24500,
+    "note": "детерминированная классификация: тип по всем кандидатам (1/2), падеж через normal_form + ы->без ы, филлеры/числа/длина<3 отсеяны"
+  },
+  "no_errors": {
+    "total": 4088,
+    "ratio_to_filtered": "2:1",
+    "len_hist": {
+      "21": 2758,
+      "22": 850,
+      "23": 274,
+      "24": 80,
+      "25": 42,
+      "26": 34,
+      "27": 14,
+      "28": 2,
+      "29": 6,
+      "30": 10,
+      "31": 4,
+      "33": 2,
+      "34": 2,
+      "35": 2,
+      "41": 2,
+      "42": 2,
+      "43": 2,
+      "69": 2
+    },
+    "deficit": 2,
+    "note": "equal-окна, длина сэмплирована из гистограммы filtered; raw == clean; L=21 перекрывается (шаг 1), остальные — шаг L"
+  },
+  "generator": {
+    "total": 2045,
+    "split": {
+      "train": 1578,
+      "val": 175,
+      "test": 292
+    },
+    "split_by": "file",
+    "type_distribution": {
+      "all": {
+        "toponym": 831,
+        "term": 674,
+        "name": 305,
+        "ethnonym": 235
+      },
+      "train": {
+        "toponym": 648,
+        "term": 493,
+        "name": 242,
+        "ethnonym": 195
+      },
+      "val": {
+        "toponym": 73,
+        "term": 47,
+        "name": 34,
+        "ethnonym": 21
+      },
+      "test": {
+        "ethnonym": 19,
+        "toponym": 110,
+        "name": 29,
+        "term": 134
+      }
+    },
+    "format": {
+      "instruction": "Исправь ошибку в фрагменте.\\n\\nФрагмент: {raw}",
+      "output": "{clean}",
+      "fields": [
+        "instruction",
+        "output",
+        "type",
+        "file",
+        "ops",
+        "candidates"
+      ]
+    }
+  },
+  "detector": {
+    "total": 6133,
+    "positive": 2045,
+    "negative": 4088,
+    "ratio": "2:1 (negative:positive)",
+    "split": {
+      "train": 4806,
+      "val": 542,
+      "test": 785
+    },
+    "split_by": "file (общий с генератором)",
+    "class_distribution": {
+      "all": {
+        "YES": 2045,
+        "NO": 4088
+      },
+      "train": {
+        "YES": 1578,
+        "NO": 3228
+      },
+      "val": {
+        "NO": 367,
+        "YES": 175
+      },
+      "test": {
+        "NO": 493,
+        "YES": 292
+      }
+    },
+    "format": {
+      "instruction": "Это ошибка? Ответь ДА или НЕТ.\\n\\nФрагмент: {text}",
+      "output": "ДА | НЕТ",
+      "fields": [
+        "instruction",
+        "output",
+        "label",
+        "type",
+        "file",
+        "raw",
+        "clean"
+      ]
+    }
+  },
+  "limitations": [
+    "2 045 ошибок против 4–5 тыс. в статье (меньше корпус)",
+    "Top-1 (не N-best): select-ветка статьи не воспроизводится",
+    "норма — equal-отрезки (не синтетика)",
+    "L=21 окна перекрываются (шаг 1), но split по file исключает утечку",
+    "дефицит L=150 (2 штуки)",
+    "выбросы длин 34–150 — единицы"
+  ]
+}

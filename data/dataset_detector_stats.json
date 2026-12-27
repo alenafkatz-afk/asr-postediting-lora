@@ -1,0 +1,92 @@
+{
+  "source_positive": "/content/drive/MyDrive/Проект постобработка интервью/dataset_filtered.json",
+  "source_negative": "/content/drive/MyDrive/Проект постобработка интервью/dataset_no_errors.json",
+  "total": 6133,
+  "positive": 2045,
+  "negative": 4088,
+  "ratio": "2:1 (negative:positive)",
+  "split": {
+    "train": 4806,
+    "val": 542,
+    "test": 785
+  },
+  "split_by": "file (общий с генератором)",
+  "seed": 42,
+  "class_distribution": {
+    "all": {
+      "YES": 2045,
+      "NO": 4088
+    },
+    "train": {
+      "YES": 1578,
+      "NO": 3228
+    },
+    "val": {
+      "NO": 367,
+      "YES": 175
+    },
+    "test": {
+      "NO": 493,
+      "YES": 292
+    }
+  },
+  "files": {
+    "train": [
+      "Pyat_22_02",
+      "Pyat_22_03",
+      "Pyat_22_04_1",
+      "Pyat_22_04_2",
+      "Pyat_22_05",
+      "Pyat_22_06",
+      "Pyat_22_07",
+      "Pyat_22_14",
+      "Pyat_22_15",
+      "Pyat_22_16",
+      "Pyat_22_18",
+      "Pyat_22_19",
+      "Pyat_22_20",
+      "Pyat_22_21",
+      "Pyat_22_22",
+      "Pyat_22_23",
+      "Pyat_22_24",
+      "Pyat_22_26",
+      "Pyat_22_27",
+      "Pyat_22_28",
+      "Pyat_22_30",
+      "Pyat_22_36",
+      "Pyat_23_03",
+      "Pyat_23_08",
+      "Pyat_23_09",
+      "Pyat_23_11",
+      "Pyat_23_17",
+      "Pyat_23_20",
+      "Pyat_23_22",
+      "Pyat_23_26"
+    ],
+    "val": [
+      "Pyat_22_13",
+      "Pyat_22_17",
+      "Pyat_22_29",
+      "Pyat_23_27"
+    ],
+    "test": [
+      "Pyat_22_09",
+      "Pyat_22_25",
+      "Pyat_22_31",
+      "Pyat_22_33"
+    ]
+  },
+  "format": {
+    "instruction": "Это ошибка? Ответь ДА или НЕТ.\\n\\nФрагмент: {text}",
+    "output": "ДА | НЕТ",
+    "fields": [
+      "instruction",
+      "output",
+      "label",
+      "type",
+      "file",
+      "raw",
+      "clean"
+    ]
+  }
+}
