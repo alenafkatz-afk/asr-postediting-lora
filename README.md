@@ -109,5 +109,5 @@ python scripts/wer_by_type.py
 ## Ссылки
 
 - Статья: arXiv:2610.15056
-- Google Диск (адаптеры, `dataset_blocks.json`): https://drive.google.com/drive/folders/1-zo8tj2EpvtmyNLUgASgb80ynvRXamaE?usp=sharing
+- Google Диск (адаптеры, `dataset_blocks.json`): https://drive.google.com/drive/folders/1p7qTnd-olw3miEAFXl1tDfzNzX0YfK_5?usp=drive_link
 ```
